@@ -50,7 +50,7 @@ var _exit := Vector2.ZERO
 var _room_size := Vector2(624.0, 336.0)
 var _camera: Camera2D
 var _follow_cam := false
-var _marker: Polygon2D
+var _marker: ClickMarker.Flat
 var _shot := false
 var _verify_exit := false
 var _leaving := false
@@ -181,7 +181,7 @@ func _ready() -> void:
 	_camera.make_current()
 	_camera.reset_smoothing()
 	_camera.force_update_scroll()
-	_marker = _make_marker()
+	_marker = ClickMarker.make_flat()
 	add_child(_marker)
 	_labels(TITLES[kind])
 	_build_tip()
@@ -1312,15 +1312,6 @@ func _block_leave_home() -> void:
 	)
 
 
-func _make_marker() -> Polygon2D:
-	var poly := Polygon2D.new()
-	poly.polygon = PackedVector2Array([Vector2(0, -6), Vector2(6, 0), Vector2(0, 6), Vector2(-6, 0)])
-	poly.color = Color(0.95, 0.82, 0.35, 0.9)
-	poly.z_index = 6
-	poly.visible = false
-	return poly
-
-
 func _unhandled_input(event: InputEvent) -> void:
 	if _shot or _verify_exit:
 		return
@@ -1361,8 +1352,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if local.y > _room_size.y - 48.0 and absf(local.x - (_exit.x - ORIGIN.x)) < 58.0:
 		point = _exit
 	player.walk_to(point)
-	_marker.position = point
-	_marker.visible = true
+	_marker.show_at(point)
 	get_viewport().set_input_as_handled()
 
 

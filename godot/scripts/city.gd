@@ -172,7 +172,7 @@ var _dust_particles: CPUParticles3D
 var _campfire_base_energy := 1.45
 var _campfire_spr: AnimatedSprite3D
 var _campfire_light: OmniLight3D
-var _marker: MeshInstance3D
+var _marker: ClickMarker.Ground
 var _toast: Label
 var _toast_tw: Tween
 var _quest: Label
@@ -1769,19 +1769,7 @@ func _build_player() -> void:
 
 
 func _build_marker() -> void:
-	# 点地目标标记：金色扁圆片，始终不受光照影响
-	_marker = MeshInstance3D.new()
-	var cyl := CylinderMesh.new()
-	cyl.top_radius = 0.16
-	cyl.bottom_radius = 0.16
-	cyl.height = 0.02
-	_marker.mesh = cyl
-	var m := StandardMaterial3D.new()
-	m.albedo_color = Color(0.95, 0.82, 0.35, 0.9)
-	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	_marker.material_override = m
-	_marker.visible = false
+	_marker = ClickMarker.make_ground()
 	add_child(_marker)
 
 
@@ -2082,8 +2070,7 @@ func _approach_interactable(item: Dictionary) -> void:
 	_pending_interact = item
 	var stand: Vector2 = item["stand"]
 	_kaz_walk_to(stand)
-	_marker.position = _w(stand) + Vector3(0.0, 0.02, 0.0)
-	_marker.visible = true
+	_marker.show_at(_w(stand) + Vector3(0.0, 0.03, 0.0))
 
 
 func _run_interactable(item: Dictionary) -> void:
@@ -2589,8 +2576,7 @@ func _approach_building(rect: Rect2, kind: String) -> void:
 	_pending_kind = kind
 	_pending_door = _door_for(rect)
 	_kaz_walk_to(_pending_door)
-	_marker.position = _w(_pending_door) + Vector3(0.0, 0.02, 0.0)
-	_marker.visible = true
+	_marker.show_at(_w(_pending_door) + Vector3(0.0, 0.03, 0.0))
 
 
 func _enter_building() -> void:
@@ -2774,8 +2760,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		if p.y > WALL_Y:
 			_line("上城区城门目前戒严，可以向城门金狮守卫打听情况。")
 		_kaz_walk_to(p)
-		_marker.position = _w(p) + Vector3(0.0, 0.02, 0.0)
-		_marker.visible = true
+		_marker.show_at(_w(p) + Vector3(0.0, 0.03, 0.0))
 		get_viewport().set_input_as_handled()
 
 

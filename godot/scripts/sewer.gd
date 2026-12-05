@@ -133,7 +133,7 @@ var _torch_base_energies: Array[float] = []
 var _dust_particles: CPUParticles3D
 var _occluders: Array[Dictionary] = []
 var _map_labels: Array[Label3D] = []
-var _marker: MeshInstance3D
+var _marker: ClickMarker.Ground
 
 # 动态机关视觉节点
 var _bridge_pivot: Node3D
@@ -1190,18 +1190,7 @@ func _build_post_fx() -> void:
 
 
 func _build_marker() -> void:
-	_marker = MeshInstance3D.new()
-	var cyl := CylinderMesh.new()
-	cyl.top_radius = 0.18
-	cyl.bottom_radius = 0.18
-	cyl.height = 0.02
-	_marker.mesh = cyl
-	var m := StandardMaterial3D.new()
-	m.albedo_color = Color(0.95, 0.84, 0.36, 0.9)
-	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	_marker.material_override = m
-	_marker.visible = false
+	_marker = ClickMarker.make_ground()
 	add_child(_marker)
 
 
@@ -1360,13 +1349,11 @@ func _unhandled_input(event: InputEvent) -> void:
 			_pending_interact = hit
 			_kaz_walk_to(hit["stand"] * PPU)
 			var sy := _surface_height_at_m(hit["stand"])
-			_marker.position = Vector3(hit["stand"].x, sy + 0.03, hit["stand"].y)
-			_marker.visible = true
+			_marker.show_at(Vector3(hit["stand"].x, sy + 0.03, hit["stand"].y))
 			get_viewport().set_input_as_handled()
 			return
 		_kaz_walk_to(pt_m * PPU)
-		_marker.position = Vector3(pt_m.x, _surface_height_at_m(pt_m) + 0.03, pt_m.y)
-		_marker.visible = true
+		_marker.show_at(Vector3(pt_m.x, _surface_height_at_m(pt_m) + 0.03, pt_m.y))
 		get_viewport().set_input_as_handled()
 
 

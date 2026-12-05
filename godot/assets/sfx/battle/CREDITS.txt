@@ -1,0 +1,17 @@
+斩击野兽音效（均为免费可商用）
+
+1) qubodup (Iwan Gabovitch) — Swishes Sound Pack (CC0)
+   https://opengameart.org/content/swishes-sound-pack
+   使用：swish.wav（挥剑破风声；slash_beast.ogg 亦包含此声）
+
+2) Mixkit — Mixkit Stock Assets Free License（免费可商用，无需署名）
+   https://mixkit.co/license/#sfxFree
+   使用：
+   - hit_beast.ogg = Body punch quick hit (ID 2153, 纯闷击)
+                 + Sword cutting flesh (ID 2788, 切肉瞬态, 延迟15ms叠放)
+   - slash_beast.ogg = 挥砍(0.8) + 0.06s 间隔 + 上述合成命中，总时长 0.67s，无人声
+
+3) artisticdude — RPG Sound Pack (CC0)
+   https://opengameart.org/content/rpg-sound-pack
+   使用：card_play.wav, shield_up.wav, block_hit.wav, poison.wav,
+        buff_magic.wav, foe_death.wav, victory_coin.wav, multi_slash.wav

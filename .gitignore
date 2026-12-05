@@ -1,0 +1,98 @@
+node_modules
+dist
+.DS_Store
+**/__MACOSX/
+**/__pycache__/
+
+tools/templates.tpz
+
+build/
+godot/city_preview.png*
+godot/preview*.png*
+godot/sewer_preview.png*
+
+# 原始素材包（见 README：不进 git，本地自行保留）
+sources/
+
+# 显卡驱动日志，不是工程文件
+godot/NVIDIA Corporation/
+
+# 源素材加工缓存 / 大包解压中间产物
+tools/winlu_blocks/
+tools/_spooky_full/
+tools/engine/
+tools/.cache/
+godot/assets/sewer/detail.zip
+godot/assets/sewer/kit.zip
+godot/assets/sewer/water.zip
+godot/assets/sewer/detail/1_._iron_sewer_grate_floor_drain_2_._open_manhole_*.png
+godot/assets/sewer/detail/1_._iron_sewer_grate_floor_drain_2_._open_manhole_*.png.import
+
+# 截图、预览、评测图（不进版本库）
+_deco_grid.png
+tools/_*/
+tools/_*.png
+tools/_*.jpg
+tools/_*.jpeg
+tools/_*.txt
+tools/_*.log
+tools/_*.py
+tools/_*.gd
+tools/_*.ps1
+tools/coord_*.png
+tools/battle_smite.png
+tools/server_*.png
+tools/xui_*.png
+tools/portraits/*.png
+tools/portraits/*.jpg
+tools/portraits/standby/
+
+# 早期网页原型与本机截图
+game/
+google-account-error.jpg
+v2rayng-screenshot*.jpg
+tools/continent-*.png
+tools/ground-samples.png
+tools/label-background-report.png
+tools/interior_candidates/
+tools/review/
+tools/world-map-candidates/
+tools/overworld-catalog/
+
+# 一次性探查 / 预览脚本
+tools/check_ground_samples.py
+tools/download_interior_previews.py
+tools/extract_itch_interior_links.py
+tools/inspect_*.py
+tools/preview_lock_style_*.py
+
+# 废弃资源备份
+godot/assets/fishclub/_old_modern/
+
+# 临时工具缓存、迭代对比截图与灰度试验目录（本地留存，不污染远端仓库）
+.tmp/
+godot/hd2d_*_preview.png*
+godot/hd2d_*_v*.png*
+godot/verify_replace_*/
+tools/asset_previews/
+tools/fetch_asset_previews.py
+tools/kaz_home_editable/
+tools/kaz_home_graybox/
+tools/kaz_home_hd2d/
+tools/reference/
+tools/references/
+
+# 本轮验收截图、本地草稿与候选素材目录
+_verify_portraits/
+working files/
+godot/_sewer_v1_err.txt
+godot/city_check_*.png*
+godot/city_v*_*.png*
+godot/city_well_*.png*
+godot/forest_roamer_*.png*
+godot/sewer_v*_*.png*
+godot/shot_v*_*.png*
+godot/assets/portraits/portraits-preview*.png*
+godot/assets/candidates/
+godot/assets/huiyu-draft/
+

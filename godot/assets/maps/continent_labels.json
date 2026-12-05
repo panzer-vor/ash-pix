@@ -1,0 +1,372 @@
+[
+  {
+    "text": "洛兰大教堂",
+    "at": [
+      430,
+      887
+    ],
+    "size": 11,
+    "color": "#f0ead5",
+    "box": false
+  },
+  {
+    "text": "裂谷黑塔",
+    "at": [
+      615,
+      218
+    ],
+    "size": 11,
+    "color": "#e4c4ee",
+    "box": false
+  },
+  {
+    "text": "龙息谷",
+    "at": [
+      790,
+      242
+    ],
+    "size": 13,
+    "color": "#f0d0ac",
+    "box": false
+  },
+  {
+    "text": "雪松村",
+    "at": [
+      355,
+      256
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "冻河村",
+    "at": [
+      625,
+      361
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "西境村",
+    "at": [
+      145,
+      431
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "麦坡村",
+    "at": [
+      275,
+      536
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "灰矿镇",
+    "at": [
+      790,
+      520
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "黑沙村",
+    "at": [
+      865,
+      636
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "芦湾村",
+    "at": [
+      245,
+      690
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "林语村",
+    "at": [
+      220,
+      816
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "湖畔集",
+    "at": [
+      585,
+      636
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "松口村",
+    "at": [
+      480,
+      816
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "青禾村",
+    "at": [
+      690,
+      766
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "河湾镇",
+    "at": [
+      650,
+      886
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "稻川村",
+    "at": [
+      780,
+      761
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "海田村",
+    "at": [
+      875,
+      816
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "霜牙洞",
+    "at": [
+      680,
+      237
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "西风洞",
+    "at": [
+      112,
+      485
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "炉心矿洞",
+    "at": [
+      755,
+      491
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "银潮洞",
+    "at": [
+      148,
+      776
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "灰松洞",
+    "at": [
+      370,
+      714
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "南岭洞",
+    "at": [
+      355,
+      876
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "潮音洞",
+    "at": [
+      875,
+      712
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "古树圣所",
+    "at": [
+      166,
+      620
+    ],
+    "size": 11,
+    "color": "#d5edce",
+    "box": false
+  },
+  {
+    "text": "断桥遗迹",
+    "at": [
+      351,
+      614
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "联军残营",
+    "at": [
+      319,
+      445
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "东隘哨塔",
+    "at": [
+      710,
+      394
+    ],
+    "size": 10,
+    "color": "#e8e5d4",
+    "box": false
+  },
+  {
+    "text": "冰湖遗迹",
+    "at": [
+      445,
+      278
+    ],
+    "size": 11,
+    "color": "#e4f0ee",
+    "box": false
+  },
+  {
+    "text": "巨像山遗迹",
+    "at": [
+      700,
+      615
+    ],
+    "size": 11,
+    "color": "#e7dfc9",
+    "box": false
+  },
+  {
+    "text": "神樱",
+    "at": [
+      785,
+      858
+    ],
+    "size": 10,
+    "color": "#f2d0db",
+    "box": false
+  },
+  {
+    "text": "银沙河",
+    "at": [
+      294,
+      619
+    ],
+    "size": 10,
+    "color": "#c8e3e4",
+    "box": false
+  },
+  {
+    "text": "洛兰河",
+    "at": [
+      610,
+      800
+    ],
+    "size": 10,
+    "color": "#c8e3e4",
+    "box": false
+  },
+  {
+    "text": "穗川",
+    "at": [
+      804,
+      704
+    ],
+    "size": 10,
+    "color": "#c8e3e4",
+    "box": false
+  },
+  {
+    "text": "冰镜湖",
+    "at": [
+      428,
+      231
+    ],
+    "size": 10,
+    "color": "#edf5f0",
+    "box": false
+  },
+  {
+    "text": "黑沙荒地",
+    "at": [
+      836,
+      657
+    ],
+    "size": 11,
+    "color": "#ddd4c0",
+    "box": false
+  },
+  {
+    "text": "穗川湿地",
+    "at": [
+      702,
+      665
+    ],
+    "size": 10,
+    "color": "#d2dfca",
+    "box": false
+  }
+]

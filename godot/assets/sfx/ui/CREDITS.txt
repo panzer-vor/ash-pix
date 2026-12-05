@@ -1,0 +1,5 @@
+拍桌／木击音效（免费可商用）
+
+1) Kenney — Impact Sounds（CC0）
+   https://kenney.nl/assets/impact-sounds
+   使用：desk_slam.ogg = impactWood_heavy_000.ogg
